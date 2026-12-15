@@ -1,5 +1,14 @@
-Bem-vindo ao meu GitHub! Estou sempre em busca de aprendizado e evolução no mundo da programação, com foco especial em desenvolvimento back-end. Aqui você encontrará projetos que refletem meu compromisso com boas práticas de codificação, otimização de desempenho e a construção de soluções robustas. <br> <br> Além disso, estou sempre explorando novas tecnologias e frameworks para ampliar meu conhecimento e aprimorar minhas habilidades. Sinta-se à vontade para explorar meus repositórios e acompanhar minha jornada de crescimento na área.
-#
+#### | 🚀 Sobre mim
+ 
+Estou sempre em busca de aprendizado e evolução no mundo da programação, com foco em **desenvolvimento back-end**. Meus projetos refletem meu compromisso com:
+ 
+- ✅ Boas práticas de codificação e código limpo
+- ⚡ Otimização de desempenho
+- 🏗️ Construção de APIs e sistemas robustos e escaláveis
+ 
+Também estou sempre explorando novas tecnologias e frameworks para ampliar meu conhecimento. Fique à vontade para explorar meus repositórios e acompanhar minha jornada!
+
+
 
 #### |⚙️ Frameworks e soluções que utilizo
 
@@ -15,9 +24,9 @@ Bem-vindo ao meu GitHub! Estou sempre em busca de aprendizado e evolução no mu
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-#### |🔗 Conecte-se comigo
 
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@Jon-Tech)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/jonas.profile)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonas-henri/)
-[![Gnail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonashenri.aquino@gmail.com)
+#### | 📫 Vamos conversar?
+ 
+Tem uma ideia, projeto ou oportunidade? Me chame no [LinkedIn](https://www.linkedin.com/in/jonas-henri/) ou por e-mail em
+**jonashenri.aquino@gmail.com**.
+
